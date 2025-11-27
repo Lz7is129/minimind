@@ -1,0 +1,27 @@
+# 模型权重
+*.pth
+*.bin
+*.safetensors
+MiniMind2-PyTorch/
+
+# 数据集与大文件
+dataset/
+temp/
+out/
+checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.log
+
+# 编辑器
+.vscode/
+.DS_Store
+model/__pycache__
+out
+website/
+docs-minimind/
